@@ -23,13 +23,10 @@ Here's what's planned for future releases of **My Mediamo**.
 - Theme toggle (dark/light mode)
 - QR Code scan for quick device connection
 - Media title & progress display
-- Multilingual support (starting with Turkish & English)
 
 ---
 
 ## 📊 Long-Term Goals
-- Customizable hotkeys & commands
 - Integration with Spotify / YouTube
-- Cloud sync (optional, privacy-first)
 
-Stay up to date by watching the [GitHub repository](https://github.com/YOUR_USERNAME/My-Mediamo)!
+Stay up to date by watching the [GitHub repository](https://github.com/mymiamo/My-Mediamo)!
